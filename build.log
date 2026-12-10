@@ -1,0 +1,193 @@
+Downloading https://services.gradle.org/distributions/gradle-8.11.1-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%.............100%
+
+Welcome to Gradle 8.11.1!
+
+Here are the highlights of this release:
+ - Parallel load and store for Configuration Cache
+ - Java compilation errors at the end of the build output
+ - Consolidated report for warnings and deprecations
+
+For more details see https://docs.gradle.org/8.11.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :salon:preBuild UP-TO-DATE
+> Task :forja:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :forja:preReleaseBuild UP-TO-DATE
+> Task :salon:preReleaseBuild UP-TO-DATE
+> Task :forja:mergeReleaseJniLibFolders
+> Task :salon:mergeReleaseJniLibFolders
+> Task :app:mergeReleaseJniLibFolders
+> Task :salon:mergeReleaseNativeLibs NO-SOURCE
+> Task :salon:stripReleaseDebugSymbols NO-SOURCE
+> Task :salon:extractReleaseNativeSymbolTables NO-SOURCE
+> Task :salon:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :salon:checkReleaseDuplicateClasses
+> Task :salon:javaPreCompileRelease
+> Task :salon:checkReleaseAarMetadata
+> Task :salon:generateReleaseResValues
+> Task :salon:mapReleaseSourceSetPaths
+> Task :salon:generateReleaseResources
+> Task :salon:packageReleaseResources
+> Task :salon:mergeReleaseResources
+> Task :salon:createReleaseCompatibleScreenManifests
+> Task :salon:extractDeepLinksRelease
+> Task :salon:parseReleaseLocalResources
+> Task :salon:processReleaseMainManifest
+> Task :salon:processReleaseManifest
+> Task :salon:desugarReleaseFileDependencies
+> Task :salon:mergeReleaseStartupProfile
+> Task :salon:processReleaseManifestForPackage
+> Task :salon:processReleaseResources
+> Task :salon:mergeExtDexRelease
+
+> Task :salon:compileReleaseJavaWithJavac
+Note: /home/runner/work/Lumen-TV/Lumen-TV/salon/src/main/java/app/lumen/salon/LaunchActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :forja:mergeReleaseNativeLibs
+> Task :app:mergeReleaseNativeLibs
+> Task :app:buildKotlinToolingMetadata
+
+> Task :forja:stripReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libffmpegJNI.so.
+
+> Task :app:stripReleaseDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so, libffmpegJNI.so.
+
+> Task :forja:checkReleaseDuplicateClasses
+> Task :forja:extractReleaseNativeSymbolTables
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateReleaseBuildConfig
+> Task :app:checkReleaseDuplicateClasses
+> Task :forja:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :forja:buildKotlinToolingMetadata
+> Task :forja:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :forja:generateReleaseBuildConfig
+> Task :app:extractReleaseNativeSymbolTables
+> Task :forja:generateReleaseResValues FROM-CACHE
+> Task :salon:dexBuilderRelease
+> Task :app:checkReleaseAarMetadata
+> Task :forja:checkReleaseAarMetadata
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:generateReleaseResValues FROM-CACHE
+> Task :salon:mergeReleaseArtProfile
+> Task :salon:mergeReleaseGlobalSynthetics
+> Task :forja:mapReleaseSourceSetPaths
+> Task :app:mapReleaseSourceSetPaths
+> Task :forja:generateReleaseResources
+> Task :salon:mergeReleaseShaders
+> Task :salon:compileReleaseShaders NO-SOURCE
+> Task :salon:generateReleaseAssets UP-TO-DATE
+> Task :app:generateReleaseResources
+> Task :salon:mergeReleaseAssets
+> Task :salon:compressReleaseAssets
+> Task :salon:mergeDexRelease
+> Task :salon:extractReleaseVersionControlInfo
+> Task :salon:compileReleaseArtProfile
+> Task :salon:processReleaseJavaRes NO-SOURCE
+> Task :salon:optimizeReleaseResources
+> Task :salon:collectReleaseDependencies
+> Task :salon:mergeReleaseJavaResource
+> Task :salon:sdkReleaseDependencyData
+> Task :salon:validateSigningRelease
+> Task :salon:writeReleaseAppMetadata
+> Task :salon:writeReleaseSigningConfigVersions
+> Task :forja:packageReleaseResources
+> Task :salon:packageRelease
+> Task :app:packageReleaseResources
+> Task :forja:parseReleaseLocalResources
+> Task :app:parseReleaseLocalResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :forja:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease FROM-CACHE
+> Task :forja:extractDeepLinksRelease FROM-CACHE
+> Task :forja:mergeReleaseResources
+> Task :salon:createReleaseApkListingFileRedirect
+> Task :salon:assembleRelease
+> Task :app:processReleaseMainManifest
+> Task :forja:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :forja:processReleaseManifest
+> Task :forja:javaPreCompileRelease FROM-CACHE
+> Task :forja:processReleaseManifestForPackage
+> Task :app:processReleaseManifestForPackage
+> Task :app:javaPreCompileRelease FROM-CACHE
+> Task :app:mergeReleaseResources
+> Task :app:mergeReleaseArtProfile
+> Task :app:extractProguardFiles
+> Task :app:mergeReleaseStartupProfile
+> Task :app:mergeReleaseShaders
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseAssets
+> Task :forja:processReleaseResources
+> Task :app:compressReleaseAssets
+> Task :app:extractReleaseVersionControlInfo
+> Task :app:processReleaseResources
+> Task :app:collectReleaseDependencies
+> Task :forja:desugarReleaseFileDependencies
+> Task :forja:mergeReleaseStartupProfile
+> Task :app:convertLinkedResourcesToProtoRelease
+> Task :app:sdkReleaseDependencyData
+> Task :app:validateSigningRelease
+> Task :app:writeReleaseAppMetadata
+> Task :app:writeReleaseSigningConfigVersions
+> Task :app:compileReleaseKotlin
+> Task :forja:compileReleaseKotlin
+> Task :forja:mergeExtDexRelease
+
+> Task :forja:compileReleaseKotlin
+w: file:///home/runner/work/Lumen-TV/Lumen-TV/forja/src/main/java/app/lumen/forja/ui/components/Inputs.kt:98:35 'val Icons.Filled.Backspace: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Backspace.
+
+> Task :app:compileReleaseKotlin
+w: file:///home/runner/work/Lumen-TV/Lumen-TV/app/src/main/java/app/lumen/tv/player/PlayerScreen.kt:823:77 'val Icons.Filled.OpenInNew: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.OpenInNew.
+w: file:///home/runner/work/Lumen-TV/Lumen-TV/app/src/main/java/app/lumen/tv/player/PlayerScreen.kt:962:59 'val Icons.Filled.FormatListBulleted: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.FormatListBulleted.
+w: file:///home/runner/work/Lumen-TV/Lumen-TV/app/src/main/java/app/lumen/tv/ui/components/Inputs.kt:252:58 'val Icons.Filled.Backspace: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Backspace.
+w: file:///home/runner/work/Lumen-TV/Lumen-TV/app/src/main/java/app/lumen/tv/ui/components/Inputs.kt:359:35 'val Icons.Filled.Backspace: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Backspace.
+w: file:///home/runner/work/Lumen-TV/Lumen-TV/app/src/main/java/app/lumen/tv/ui/screens/LoginScreen.kt:147:41 'val Icons.Filled.Login: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Login.
+
+> Task :app:compileReleaseJavaWithJavac
+> Task :app:mergeReleaseGeneratedProguardFiles
+> Task :app:processReleaseJavaRes
+> Task :app:expandReleaseArtProfileWildcards
+> Task :app:mergeReleaseJavaResource
+> Task :forja:compileReleaseJavaWithJavac
+> Task :forja:dexBuilderRelease
+> Task :forja:mergeReleaseArtProfile
+> Task :forja:mergeReleaseShaders
+> Task :forja:compileReleaseShaders NO-SOURCE
+> Task :forja:generateReleaseAssets UP-TO-DATE
+> Task :forja:mergeReleaseAssets
+> Task :forja:mergeReleaseGlobalSynthetics
+> Task :forja:compressReleaseAssets FROM-CACHE
+> Task :forja:extractReleaseVersionControlInfo
+> Task :forja:processReleaseJavaRes
+> Task :forja:optimizeReleaseResources
+> Task :forja:mergeReleaseJavaResource
+> Task :forja:collectReleaseDependencies
+> Task :forja:sdkReleaseDependencyData
+> Task :forja:validateSigningRelease
+> Task :forja:writeReleaseAppMetadata
+> Task :forja:writeReleaseSigningConfigVersions
+> Task :forja:mergeDexRelease
+> Task :forja:compileReleaseArtProfile
+> Task :forja:packageRelease
+> Task :forja:createReleaseApkListingFileRedirect
+> Task :forja:assembleRelease
+> Task :app:minifyReleaseWithR8
+> Task :app:compileReleaseArtProfile
+> Task :app:shrinkReleaseRes
+> Task :app:convertShrunkResourcesToBinaryRelease
+> Task :app:optimizeReleaseResources
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect
+> Task :app:assembleRelease
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run-1796932654834.json
+[Incubating] Problems report is available at: file:///home/runner/work/Lumen-TV/Lumen-TV/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 3m 40s
+130 actionable tasks: 123 executed, 7 from cache

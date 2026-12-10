@@ -35,10 +35,25 @@ Le dépôt compile aussi **Forja TV** (module `forja/`) : le catalogue de [forja
 Installation avec Downloader, comme Lumen TV :
 `https://github.com/hflowat-maker/Lumen-TV/releases/latest/download/forja-tv.apk`
 
+## Salon (télécommande iPhone)
+
+Le dépôt compile aussi **Salon** (module `salon/`) : une petite appli pour la TV qui transforme l'iPhone en télécommande, sans rien installer sur l'iPhone.
+
+- Sur la TV, Salon tourne en permanence (il démarre avec la TV) et sert une page de télécommande sur **http://salon.local:8765** ; l'écran de l'appli affiche aussi un QR code et l'adresse IP directe.
+- Les commandes passent par le service de télécommande officiel de Google TV (celui de l'appli Google TV) : elles fonctionnent dans toutes les applis.
+- **Pavé** : glisser pour se déplacer, toucher une flèche ou OK, maintenir une flèche pour répéter, maintenir OK pour l'appui long (Ma liste dans Lumen) ; **Retour, Accueil, Lecture/Pause, volume, muet, veille** ; **Clavier** (tape du texte dans le champ ouvert sur la TV ; s'ouvre tout seul quand la TV demande une saisie) ; **Applis** (ouvre n'importe quelle appli de la TV).
+- Première fois : touche « Afficher le code sur la télé » sur l'iPhone et tape le code à 6 caractères qui apparaît sur la TV.
+- Dans Safari : Partager → « Sur l'écran d'accueil » pour l'avoir comme une appli.
+
+Installation avec Downloader :
+`https://github.com/hflowat-maker/Lumen-TV/releases/latest/download/salon.apk`
+
+Puis ouvrir Salon une fois sur la TV.
+
 ## Compilation locale
 
 ```
 ./gradlew assembleRelease
 ```
 
-Les APK se trouvent dans `app/build/outputs/apk/release/` (Lumen TV) et `forja/build/outputs/apk/release/` (Forja TV).
+Les APK se trouvent dans `app/build/outputs/apk/release/` (Lumen TV), `forja/build/outputs/apk/release/` (Forja TV) et `salon/build/outputs/apk/release/` (Salon).

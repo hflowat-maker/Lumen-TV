@@ -17,3 +17,4 @@ dependencyResolutionManagement {
 rootProject.name = "LumenTV"
 include(":app")
 include(":forja")
+include(":salon")

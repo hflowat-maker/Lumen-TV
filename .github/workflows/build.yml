@@ -51,6 +51,7 @@ jobs:
         run: |
           cp app/build/outputs/apk/release/app-release.apk lumen-tv.apk
           cp forja/build/outputs/apk/release/forja-release.apk forja-tv.apk
+          cp salon/build/outputs/apk/release/salon-release.apk salon.apk
 
       - uses: actions/upload-artifact@v4
         with:
@@ -58,19 +59,20 @@ jobs:
           path: |
             lumen-tv.apk
             forja-tv.apk
+            salon.apk
 
       # Les branches dev/** sont seulement compilées (journal sur build-log) ; seul main publie.
       - name: Publish APK (branch apk)
         if: github.ref == 'refs/heads/main'
         shell: bash
         run: |
-          mkdir -p /tmp/apk && cp lumen-tv.apk forja-tv.apk /tmp/apk/
+          mkdir -p /tmp/apk && cp lumen-tv.apk forja-tv.apk salon.apk /tmp/apk/
           cd /tmp/apk
           git init -q
           git checkout -q -b apk
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add lumen-tv.apk forja-tv.apk
+          git add lumen-tv.apk forja-tv.apk salon.apk
           git commit -q -m "APK build ${{ github.run_number }}"
           git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" apk
 
@@ -83,4 +85,5 @@ jobs:
           files: |
             lumen-tv.apk
             forja-tv.apk
+            salon.apk
           make_latest: true
